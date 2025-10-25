@@ -1,0 +1,8 @@
+# Ignore Visual Studio folder and temporary files
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
